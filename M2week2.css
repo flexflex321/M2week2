@@ -1,0 +1,12 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+button {
+    padding: 8px 12px;
+    margin: 10px 0;
+    cursor: pointer;
+}
+div {
+    margin-bottom: 20px;
+}
